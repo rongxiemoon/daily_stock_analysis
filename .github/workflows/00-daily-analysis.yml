@@ -1,10 +1,7 @@
 name: 每日股票分析
 
 on:
-  # 定时触发 - 每天北京时间 22:00 (UTC 14:00)
-  schedule:
-    - cron: '0 14 * * *' # 每天 UTC 14:00 = 北京时间 22:00
-  
+  # GitHub 自带 schedule 不可靠，改由 cron-job.org 每天北京时间 21:00 调用
   # 手动触发
   workflow_dispatch:
     inputs:
